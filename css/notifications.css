@@ -1,0 +1,51 @@
+.notifications a{
+    color:black;
+    text-decoration: none;
+    font-size: 17px;
+}
+h2{
+    font-size:35px;
+}
+.notifications li{
+    background-color: gainsboro;
+    list-style: none;
+    padding: 0.1em 1em 0.1em 1em;
+    border-radius: 1em;
+    margin-bottom: 0.5em;
+}
+.notifications li:hover{
+    background-color: gray;
+}
+.notifications h4{
+    font-size: 20px;
+    margin: 0.5em;
+    margin-left: 0;
+}
+.notifications p{
+    margin: 0.5em;
+    margin-left: 0;
+}
+.notifications ul{
+    padding: 0;
+}
+.notifications #time{
+    font-size: 15px;
+}
+.notifications button{
+    position: relative;
+    float: right;
+    z-index: 9999;
+    margin-top: 2em;
+    margin-right: 1em;
+    border-radius: 100%;
+    padding: 0.5em 0.4em 0.5em 0.5em;
+    font-size: large;
+    background-color: crimson;
+    height: 2em;
+    width:2em;
+    color:white;
+    border: transparent;
+}
+.notifications button:hover{
+    box-shadow: 0 0 6px crimson;
+}

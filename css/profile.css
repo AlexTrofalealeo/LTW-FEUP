@@ -1,0 +1,57 @@
+h2{
+    font-size:35px;
+}
+h3{
+    font-size: 25px;
+}
+table{
+    min-width: 50em;
+    box-shadow: 0 0 6px gray;
+    border-radius: 0.5em;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background-color:crimson;
+    text-align: center;
+}
+table th{
+    padding:0.5em 5em 0.5em 5em;
+    border:none;
+}
+table tr{
+    background-color: white;
+}
+table tr:first-child{
+    background-color: transparent;
+    background: fixed;
+}
+table td{
+    padding: 0.3em 5em 0.3em 5em;
+    border:none;
+}
+table tr:last-child td:last-child{
+    border-radius: 0 0 0.5em 0;
+}
+table tr:last-child td:first-child{
+    border-radius: 0 0 0 0.5em;
+}
+td a{
+    text-decoration: none;
+    color:black;
+}
+table tr:first-child:hover{
+    background-color: transparent;
+}
+table tr:hover{
+    background-color:darkgray;
+}
+.profile p{
+    font-size: 20px;
+}
+.edit_profile{
+    position: absolute;
+    top:9.5em;
+    left: 28em;
+}
+.edit_profile img:hover{
+    filter: brightness(1.5);
+}

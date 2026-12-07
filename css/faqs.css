@@ -1,0 +1,104 @@
+h2{
+    font-size: 35px;
+}
+h3{
+    font-size: 25px;
+}
+.faqs ul{
+    margin: 0;
+    padding: 0;
+}
+.faqs li{
+    border-radius: 1em 0 1em 1em;
+    padding: 0 0 1em 0;
+    min-width: 15em;
+    max-width: 80%;
+    color:black;
+    margin-bottom: 2em;
+    font-size: 18px;
+    background-color: gainsboro;
+    border-radius: 1em;
+    list-style: none;
+}
+.faqs li h4{
+    padding: 1em;
+    margin: 0;
+    border-bottom: 0.2em solid gray;
+    box-shadow: 0 5px 8px gray;
+    border-radius: 1em;
+}
+.faqs li p{
+    padding: 1em;
+    margin: 0;
+}
+.faqs form{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 1em;
+    background-color: gainsboro;
+    padding: 0;
+    border-radius: 1em;
+    min-width: 15em;
+    max-width: 80%;
+    color: black;
+}
+.faqs #title{
+    padding: 1em;
+    padding-bottom: 0;
+    margin: 0;
+    border-bottom: 0.2em solid gray;
+    box-shadow: 0 5px 8px gray;
+    border-radius: 1em;
+}
+.faqs input{
+    font-size: 15px;
+    width: 94.8%;
+    border-radius: 1em;
+    border: transparent;
+    padding: 0 1em 0 1em;
+    height: 1.8em;
+    background-color: white;
+}
+.faqs #text{
+    padding: 1em;
+    margin: 0;
+}
+.faqs textarea{
+    font-size: 15px;
+    border-radius: 1em;
+    border: transparent;
+    padding: 0.5em 1em 0.5em 1em;
+    width: 100%;
+    margin-top: 0.5em;
+    background-color: white;
+}
+.faqs #submit:hover{
+    font-weight: bold;
+    box-shadow: 0px 0px 6px crimson;
+}
+.faqs #submit{
+    width: 50%;
+    padding: 0;
+    font-size: large;
+    margin-bottom: 1em;
+    background-color: crimson;
+    color: white;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+.faqs button{
+    position: relative;
+    float: right;
+    z-index: 9999;
+    margin-top:3em;
+    margin-right:10em;
+    border-radius: 100%;
+    padding: 0.5em;
+    font-size: large;
+    background-color: gainsboro;
+    color:white;
+    border: black solid 0.1em;
+}
+.faqs button:hover{
+    box-shadow: 0 0 6px black;
+}

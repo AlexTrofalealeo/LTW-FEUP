@@ -1,0 +1,85 @@
+h2{
+    font-size:35px;
+}
+h3{
+    font-size: 25px;
+}
+table{
+    width: 80em;
+    box-shadow: 0 0 6px gray;
+    border-radius: 0.5em;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background-color:crimson;
+    text-align: center;
+    margin-bottom: 0.5em;
+}
+table th{
+    padding:0.5em 5em 0.5em 5em;
+    border:none;
+    width:26em;
+}
+table tr{
+    background-color: white;
+}
+table #department{
+    background-color: transparent;
+    background: fixed;
+    color: white;
+}
+table #element{
+    background-color: gainsboro;
+}
+table #subHeader{
+    background-color: rgb(235, 235, 235);
+}
+table td{
+    padding: 0.3em 5em 0.3em 5em;
+    border:none;
+}
+table tr:last-child td:last-child{
+    border-radius: 0 0 0.5em 0;
+}
+table tr:last-child td:first-child{
+    border-radius: 0 0 0 0.5em;
+}
+td a{
+    text-decoration: none;
+    color:black;
+}
+table tr:first-child:hover{
+    background-color: transparent;
+}
+table tr:hover{
+    background-color:darkgray;
+}
+.new_department label{
+    font-size: 18px;
+    font-weight: bold;
+}
+.new_department #name{
+    border-radius: 1em;
+    border: transparent;
+    padding: 0 1em 0 1em;
+    height: 2.5em;
+    width: 20em;
+    background-color: gainsboro;
+    font-size: 15px;
+}
+.new_department .button{
+        width: 2.5em;
+        height: 2.5em;
+        border-radius: 100%;
+        border: transparent;
+        padding:0.2em;
+        text-align: center;
+        background-color: crimson;
+        color: white; 
+        height: 2.5em;
+        font-size: 15px;
+}
+.new_department .button:hover{
+        font-weight: bold;
+        box-shadow: 0px 0px 6px crimson;
+}
+

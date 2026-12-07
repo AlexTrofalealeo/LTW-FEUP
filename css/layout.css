@@ -1,0 +1,220 @@
+
+header{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height: 7em;
+    padding: 0;
+    box-shadow: 0px 0px 6px;
+    background-color: white;
+    z-index: 10000;
+}
+header>div h1{
+    padding-left: 2em;
+    font-size: 40px;
+    margin:0;
+    padding-top: 0.8em;
+}
+header img{
+    position: absolute;
+    top:1.8em;
+    left: 1em;
+}
+#menu {
+    float:right;
+    width:50%;  
+}
+#menu ul {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    padding-right: 1em;
+}
+  
+#menu li {
+    display: inline-block;
+    flex: 1;
+    text-align: center;
+    border-radius: 0 0 0.5em 0.5em;
+}
+  
+#menu li a{
+    color: black;
+    text-decoration: none;
+}
+  
+#menu li:hover {
+    border-bottom: solid crimson 0.2em;
+    box-shadow: 0 -10px 50px gainsboro;
+    background-color: whitesmoke;
+}
+
+aside{
+    position: fixed;
+    top:7em;
+    left: 0;
+    height: 100%;
+    width:max-content;
+    background-color:gainsboro;
+    padding:0;
+    box-shadow: 0px 0px 6px;
+}
+/*.sidebar{
+    padding: 0em;
+    width:fit-content;
+    grid-area: sidebar;
+    height:100%;
+    top:20%;
+    text-align: center;
+}*/
+.sidebar ul{
+    list-style-type: none;
+    margin: 0;
+    padding:0;
+}
+
+.sidebar ul li a{
+    display: block;
+    color: #000;
+    text-decoration: none;
+    padding: 20px;
+    font-weight: bold;
+}
+.sidebar img{
+    filter:brightness(0);
+    margin-right: 10px;
+}
+.sidebar ul li{
+    border-left: 5px solid gainsboro;
+}
+.sidebar ul li:hover{
+    background-color: crimson;
+    border-left: 5px solid crimson;
+}
+
+main{
+    padding-top: 7em;
+    padding-left: 13em;
+    margin: 0;
+    min-height: 27.4em;
+}
+footer{
+    position: relative;
+    background-color: gainsboro;
+    margin:0;
+    margin-left: 11em;
+    margin-top: 5em;
+    padding: 1em;
+    padding-left: 2em;
+    z-index: -1;
+}
+body{
+    margin: 0;
+}
+.confirm_logout{
+    background-color: gainsboro;
+    border: solid 0.1em black;
+    border-radius: 1em;
+    width: 15em;
+    padding: 1em;
+    text-align: center;
+    position: absolute;
+    z-index: 10002;
+    top:15em;
+    left:47%;
+    font-size: large;
+    display:none;
+}
+.blur{
+    background-color: gainsboro;
+    opacity: 0.7;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    pointer-events: none;
+    overflow-y:auto;
+    position: fixed;
+    z-index: 10001;
+    display: none;
+}
+.confirm_button{
+    background-color: crimson;
+    color: white;
+    border-radius: 1em;
+    border: transparent;
+    padding:0.7em;
+    font-size: large;
+    text-align: center;
+    margin: 1em;
+    width:5em;
+}
+.confirm_button:hover{
+    font-weight: bold;
+    box-shadow: 0px 0px 6px crimson;
+}
+.edition{
+    font-size: large;
+    font-weight: bold;
+    margin-top: 2em;
+    background-color: crimson;
+    padding: 2em;
+    border-radius: 1em;
+    width:50%;
+    color: white;
+    text-align: center;
+    margin-left: 20%;
+}
+.edition h2{
+    margin-bottom: 1em;
+    margin-top: 0;
+}
+.edition input{
+    font-size: 15px;
+    width: fit-content;
+    border-radius: 1em;
+    border: transparent;
+    padding: 0 1em 0 1em;
+    height: 1.8em;
+    background-color: white;
+}
+.edition select{
+    font-size: 15px;
+    width: fit-content;
+    border-radius: 1em;
+    border: transparent;
+    padding: 0 1em 0 1em;
+    height: 1.8em;
+    background-color: white;
+}
+.edition textarea{
+    font-size: 15px;
+    border-radius: 1em;
+    border: transparent;
+    padding: 0.5em 1em 0.5em 1em;
+    width: 100%;
+    margin-top: 0.5em;
+    background-color: white;
+}
+.edition #submit:hover{
+    font-weight: bold;
+    box-shadow: 0px 0px 6px white;
+}
+.edition #submit{
+    width: 70%;
+    font-size: large;
+    margin-top: 1em;
+    background-color: gainsboro;
+}
+.warning{
+    color: red;
+    background-color:white;
+    border-radius:1em;
+    margin-top: 2em;
+}
